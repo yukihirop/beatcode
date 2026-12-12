@@ -79,6 +79,13 @@ with a Japanese IME on, the keys never reach the game.
 
 The combo voice (VOICEVOX / AivisSpeech) plays through `afplay`.
 
+## What it connects to
+
+beatcode itself is one Rust binary in your terminal. Everything around it just adds to the fun:
+with none of it connected, you can still play the bundled charts in silence.
+
+![What beatcode connects to: music (Spotify, YouTube Music), generative AI (OpenRouter, OpenAI, Google AI Studio), combo voices (VOICEVOX, AivisSpeech), GitHub (Gist, repositories), sharing (X, ranking) and AI agents (Claude Code, Codex)](https://raw.githubusercontent.com/yukihirop/beatcode/main/docs/images/architecture-en.png)
+
 ## Plugins
 
 More languages (C, C#, CSS, HTML, JSON, Shell, TOML, YAML, Zig, Chinese prose) and AI providers (Ollama, Google AI Studio)

@@ -77,6 +77,13 @@ curl -fsSL https://beatcode.run/install.sh | sh
 
 コンボの声(VOICEVOX / AivisSpeech)は `afplay` で鳴らします。
 
+## つながるもの
+
+真ん中はターミナルで動く Rust のバイナリ 1 本で、周りはどれも「あると楽しみが増える」ものです。
+つながっていなくても、同梱の譜面と無音で遊べます。
+
+![beatcode を支える外部サービス: 曲(Spotify・YouTube Music)、生成 AI(OpenRouter・OpenAI・Google AI Studio)、コンボの声(VOICEVOX・AivisSpeech)、GitHub(Gist・リポジトリ)、共有(X・ランキング)、AI エージェント(Claude Code・Codex)](https://raw.githubusercontent.com/yukihirop/beatcode/main/docs/images/architecture-ja.png)
+
 ## プラグイン
 
 ほかの言語(C・C#・CSS・HTML・JSON・Shell・TOML・YAML・Zig・中国語の文章)と AI の頼む先(Ollama・Google AI Studio)は
