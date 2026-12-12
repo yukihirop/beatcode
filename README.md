@@ -73,8 +73,12 @@ with a Japanese IME on, the keys never reach the game.
   Plain text works too: Japanese and English `.md` / `.txt`
 - **Play along to Spotify.** Your liked songs play inside beatcode, and the tempo and note positions come
   from analyzing the song's audio on your machine. Nothing is sent anywhere. YouTube Music works too (by driving the Pear Desktop app)
-- **4, 6 or 8 lanes, NORMAL or HARD.** More lanes split tokens into finer kinds. HARD packs the same code
+- **4, 6 or 8 lanes, NORMAL / HARD / EXTREME.** More lanes split tokens into finer kinds. HARD adds notes
+  on the off-beats where the song hits, and long strings become hold notes. EXTREME packs the same code
   into 16th notes, with chords and hold notes
+- **BME mode.** Press `m` on song select to play notes an AI wrote for the song (a `.bme` chart) instead of
+  the code's own rhythm. It needs a song (Spotify / YouTube Music) and an AI provider. The AI only gets the
+  title, the artist, the beats and the loudness numbers from the analysis: never the audio or your code
 - **It remembers.** Every finished play goes to your history; pick one to play the same song and chart again
 
 The combo voice (VOICEVOX / AivisSpeech) plays through `afplay`.

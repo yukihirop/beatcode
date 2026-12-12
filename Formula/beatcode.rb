@@ -2,17 +2,17 @@
 class Beatcode < Formula
   desc "Rhythm game for the terminal where the notes are the tokens of real source code"
   homepage "https://beatcode.run"
-  version "0.1.1"
+  version "0.2.0"
   license :cannot_represent
 
   on_macos do
     on_arm do
       url "https://github.com/yukihirop/beatcode/releases/download/v#{version}/beatcode-aarch64-apple-darwin.tar.gz"
-      sha256 "6576b3b313e492b9dba0470616a3a571eb5d64e5f463be23f5060f9c4c1652ce"
+      sha256 "bcd4571cf4eaed86b8147847390b33f2e1252b320bcd9beddfc74718dbbab7c6"
     end
     on_intel do
       url "https://github.com/yukihirop/beatcode/releases/download/v#{version}/beatcode-x86_64-apple-darwin.tar.gz"
-      sha256 "6775d920b8cd9cf7ee939bba17c089d897c49743956b420a9805f676d578054f"
+      sha256 "971d3a9c911a6d447af1a08efc0b540c1a7db17d047b945b9665d8d22849d24a"
     end
   end
 

@@ -1,6 +1,6 @@
 {
   "name": "beatcode",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "A rhythm game for the terminal where the notes are the tokens of real source code",
   "license": "SEE LICENSE IN LICENSE",
   "homepage": "https://beatcode.run",
